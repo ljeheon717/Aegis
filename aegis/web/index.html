@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A.E.G.I.S.</title>
+  <link rel="stylesheet" href="/web/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="orb-stage">
+      <canvas id="orb"></canvas>
+      <div id="title">A.E.G.I.S.</div>
+      <div id="status">대기 중</div>
+    </div>
+    <div id="chat">
+      <div id="messages"></div>
+      <form id="composer" autocomplete="off">
+        <input id="input" type="text" placeholder="메시지를 입력하세요…" />
+        <button type="submit" id="send">전송</button>
+      </form>
+    </div>
+  </div>
+  <script src="/web/app.js"></script>
+</body>
+</html>
