@@ -1,0 +1,13 @@
+# 환경 변수 / 비밀
+.env
+
+# AEGIS 로컬 메모리 (대화 기록)
+.aegis/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
